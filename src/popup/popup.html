@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文本高亮批注</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <header class="popup-header">
+            <h1>文本高亮批注</h1>
+        </header>
+        
+        <main class="popup-content">
+            <div id="annotation-list" class="annotation-list">
+                <div class="loading">加载中...</div>
+            </div>
+        </main>
+        
+        <footer class="popup-footer">
+            <button id="export-btn" class="btn btn-primary">导出当前页</button>
+            <button id="export-all-btn" class="btn btn-secondary">导出全部</button>
+        </footer>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
