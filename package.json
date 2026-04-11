@@ -1,0 +1,14 @@
+{
+  "name": "chrome-highlight-annotation",
+  "version": "1.0.0",
+  "description": "Chrome extension for text highlighting and annotation",
+  "scripts": {
+    "build": "node build.js",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "esbuild": "^0.20.2",
+    "typescript": "^5.4.5"
+  }
+}
