@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文本高亮批注</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>📌 我的批注</h1>
+      <button id="exportBtn" class="btn btn-primary">📤 导出JSON</button>
+    </header>
+    <div id="annotationList" class="annotation-list">
+      <div class="empty-state">
+        <p>当前页面暂无批注</p>
+        <p class="hint">选中文本后使用工具栏添加高亮和备注</p>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
