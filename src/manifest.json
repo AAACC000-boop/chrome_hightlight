@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Highlight Annotator",
+  "version": "1.0.0",
+  "description": "在任意网页上高亮文本并添加批注，支持自动恢复和导出",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon.svg",
+      "32": "icons/icon.svg",
+      "48": "icons/icon.svg",
+      "128": "icons/icon.svg"
+    }
+  },
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content-script.js"],
+      "css": ["content/toolbar.css"],
+      "run_at": "document_end",
+      "type": "module"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon.svg",
+    "32": "icons/icon.svg",
+    "48": "icons/icon.svg",
+    "128": "icons/icon.svg"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["content/toolbar.css", "icons/icon.svg", "shared/*.js", "content/*.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

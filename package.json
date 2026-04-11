@@ -1,0 +1,23 @@
+{
+  "name": "chrome-highlight-annotator",
+  "version": "1.0.0",
+  "description": "Chrome extension for highlighting and annotating web pages",
+  "scripts": {
+    "build": "tsc && npm run copy-assets",
+    "copy-assets": "xcopy /Y /S src\\*.html dist\\ && xcopy /Y /S src\\*.css dist\\ && xcopy /Y /S src\\manifest.json dist\\",
+    "watch": "tsc --watch",
+    "clean": "rmdir /S /Q dist 2>nul || exit 0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/chrome": "^0.0.254"
+  },
+  "keywords": [
+    "chrome-extension",
+    "highlight",
+    "annotation",
+    "manifest-v3",
+    "typescript"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,198 @@
+/**
+ * Highlight Annotator Toolbar Styles
+ */
+
+.highlight-annotator-toolbar {
+  position: fixed;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  padding: 12px;
+  z-index: 2147483647;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  min-width: 200px;
+  animation: highlight-toolbar-fade-in 0.2s ease;
+}
+
+@keyframes highlight-toolbar-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.highlight-annotator-toolbar-colors {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.highlight-annotator-toolbar-color-btn {
+  width: 24px;
+  height: 24px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.highlight-annotator-toolbar-color-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.highlight-annotator-toolbar-color-btn.active {
+  border-color: #333;
+  box-shadow: 0 0 0 2px white, 0 0 0 4px #333;
+}
+
+.highlight-annotator-toolbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.highlight-annotator-toolbar-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  flex: 1;
+  justify-content: center;
+}
+
+.highlight-annotator-toolbar-btn-note {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.highlight-annotator-toolbar-btn-note:hover {
+  background-color: #e8e8e8;
+}
+
+.highlight-annotator-toolbar-btn-cancel {
+  background-color: transparent;
+  color: #666;
+  border: 1px solid #ddd;
+}
+
+.highlight-annotator-toolbar-btn-cancel:hover {
+  background-color: #f5f5f5;
+}
+
+.highlight-annotator-toolbar-note-input {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.highlight-annotator-toolbar-note-input textarea {
+  width: 100%;
+  min-width: 250px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  resize: vertical;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.highlight-annotator-toolbar-note-input textarea:focus {
+  border-color: #2196F3;
+}
+
+.highlight-annotator-toolbar-note-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.highlight-annotator-toolbar-btn-save {
+  background-color: #2196F3;
+  color: white;
+}
+
+.highlight-annotator-toolbar-btn-save:hover {
+  background-color: #1976D2;
+}
+
+.highlight-annotator-toolbar-btn-cancel-note {
+  background-color: transparent;
+  color: #666;
+  border: 1px solid #ddd;
+}
+
+.highlight-annotator-toolbar-btn-cancel-note:hover {
+  background-color: #f5f5f5;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .highlight-annotator-toolbar {
+    background: #2d2d2d;
+    border-color: #444;
+  }
+  
+  .highlight-annotator-toolbar-colors {
+    border-color: #444;
+  }
+  
+  .highlight-annotator-toolbar-btn-note {
+    background-color: #444;
+    color: #fff;
+  }
+  
+  .highlight-annotator-toolbar-btn-note:hover {
+    background-color: #555;
+  }
+  
+  .highlight-annotator-toolbar-btn-cancel {
+    border-color: #555;
+    color: #ccc;
+  }
+  
+  .highlight-annotator-toolbar-btn-cancel:hover {
+    background-color: #444;
+  }
+  
+  .highlight-annotator-toolbar-note-input {
+    border-color: #444;
+  }
+  
+  .highlight-annotator-toolbar-note-input textarea {
+    background-color: #3d3d3d;
+    border-color: #555;
+    color: #fff;
+  }
+  
+  .highlight-annotator-toolbar-note-input textarea:focus {
+    border-color: #64B5F6;
+  }
+  
+  .highlight-annotator-toolbar-btn-cancel-note {
+    border-color: #555;
+    color: #ccc;
+  }
+  
+  .highlight-annotator-toolbar-btn-cancel-note:hover {
+    background-color: #444;
+  }
+}
